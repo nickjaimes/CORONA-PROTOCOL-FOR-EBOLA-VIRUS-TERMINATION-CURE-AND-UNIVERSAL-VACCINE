@@ -762,3 +762,9 @@ Final Equation:
 ```
 
 This protocol serves as a blueprint not just for Ebola, but for pandemic preparedness against all viral threats—creating a world where outbreaks are predicted before they start, contained before they spread, and cured before they kill.
+
+## Index
+
+The contents of this repository, in reading order:
+
+This repository contains no documents beyond this README.
